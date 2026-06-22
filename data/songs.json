@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Holocene",
+    "artist": "Bon Iver",
+    "vibes": ["nostalgia", "intimacy", "melancholy", "dreamy"]
+  },
+  {
+    "title": "Skinny Love",
+    "artist": "Bon Iver",
+    "vibes": ["grief", "intimacy", "yearning", "loneliness"]
+  },
+  {
+    "title": "All Too Well (10 Minute Version)",
+    "artist": "Taylor Swift",
+    "vibes": ["nostalgia", "grief", "yearning", "romantic_tension"]
+  },
+  {
+    "title": "Mariners Apartment Complex",
+    "artist": "Lana Del Rey",
+    "vibes": ["melancholy", "nostalgia", "intimacy", "late_night_energy"]
+  },
+  {
+    "title": "Video Games",
+    "artist": "Lana Del Rey",
+    "vibes": ["yearning", "nostalgia", "dreamy", "romantic_tension"]
+  },
+  {
+    "title": "Redbone",
+    "artist": "Childish Gambino",
+    "vibes": ["late_night_energy", "romantic_tension", "dreamy", "intimacy"]
+  },
+  {
+    "title": "Ivy",
+    "artist": "Frank Ocean",
+    "vibes": ["yearning", "grief", "romantic_tension", "melancholy"]
+  },
+  {
+    "title": "Pink + White",
+    "artist": "Frank Ocean",
+    "vibes": ["nostalgia", "euphoria", "dreamy", "intimacy"]
+  },
+  {
+    "title": "Motion Sickness",
+    "artist": "Phoebe Bridgers",
+    "vibes": ["melancholy", "grief", "yearning", "loneliness"]
+  },
+  {
+    "title": "Kyoto",
+    "artist": "Phoebe Bridgers",
+    "vibes": ["defiance", "melancholy", "nostalgia", "obsession"]
+  },
+  {
+    "title": "Between the Bars",
+    "artist": "Elliott Smith",
+    "vibes": ["intimacy", "loneliness", "melancholy", "late_night_energy"]
+  },
+  {
+    "title": "Liability",
+    "artist": "Lorde",
+    "vibes": ["loneliness", "grief", "intimacy", "melancholy"]
+  },
+  {
+    "title": "Supercut",
+    "artist": "Lorde",
+    "vibes": ["nostalgia", "obsession", "yearning", "euphoria"]
+  },
+  {
+    "title": "Nightcall",
+    "artist": "Kavinsky",
+    "vibes": ["late_night_energy", "obsession", "dreamy", "defiance"]
+  },
+  {
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "vibes": ["late_night_energy", "obsession", "euphoria", "defiance"]
+  },
+  {
+    "title": "Earned It",
+    "artist": "The Weeknd",
+    "vibes": ["romantic_tension", "obsession", "late_night_energy", "intimacy"]
+  },
+  {
+    "title": "Creep",
+    "artist": "Radiohead",
+    "vibes": ["loneliness", "yearning", "melancholy", "defiance"]
+  },
+  {
+    "title": "Fake Plastic Trees",
+    "artist": "Radiohead",
+    "vibes": ["melancholy", "yearning", "grief", "dreamy"]
+  },
+  {
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "vibes": ["nostalgia", "melancholy", "yearning", "dreamy"]
+  },
+  {
+    "title": "The Night We Met",
+    "artist": "Lord Huron",
+    "vibes": ["nostalgia", "yearning", "grief", "romantic_tension"]
+  },
+  {
+    "title": "Apocalypse",
+    "artist": "Cigarettes After Sex",
+    "vibes": ["dreamy", "intimacy", "romantic_tension", "late_night_energy"]
+  },
+  {
+    "title": "Sunset Lover",
+    "artist": "Petit Biscuit",
+    "vibes": ["dreamy", "euphoria", "nostalgia", "intimacy"]
+  },
+  {
+    "title": "Heartbeats",
+    "artist": "José González",
+    "vibes": ["intimacy", "melancholy", "yearning", "dreamy"]
+  },
+  {
+    "title": "Cherry",
+    "artist": "Harry Styles",
+    "vibes": ["grief", "nostalgia", "yearning", "romantic_tension"]
+  },
+  {
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "vibes": ["grief", "euphoria", "yearning", "defiance"]
+  },
+  {
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "vibes": ["grief", "yearning", "melancholy", "loneliness"]
+  },
+  {
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "vibes": ["grief", "yearning", "euphoria", "intimacy"]
+  },
+  {
+    "title": "Robbers",
+    "artist": "The 1975",
+    "vibes": ["obsession", "romantic_tension", "defiance", "late_night_energy"]
+  },
+  {
+    "title": "About You",
+    "artist": "The 1975",
+    "vibes": ["yearning", "nostalgia", "obsession", "melancholy"]
+  },
+  {
+    "title": "Sweater Weather",
+    "artist": "The Neighbourhood",
+    "vibes": ["romantic_tension", "late_night_energy", "intimacy", "yearning"]
+  }
+]

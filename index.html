@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VibeMatch — Songs that feel the same</title>
+    <meta
+      name="description"
+      content="Find songs that evoke the same emotion — not just the same genre."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Vibe-based music recommender</p>
+        <h1>Songs that feel <em>the same</em></h1>
+        <p class="subtitle">
+          Pick a song. We find others that evoke the same emotions — and explain
+          why they match.
+        </p>
+      </header>
+
+      <main>
+        <section class="search-panel" aria-label="Song search">
+          <label for="song-search" class="search-label">Search a song</label>
+          <div class="search-wrap">
+            <input
+              id="song-search"
+              type="search"
+              placeholder="Try Holocene, Ivy, Motion Sickness..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <ul id="suggestions" class="suggestions hidden" role="listbox"></ul>
+          </div>
+          <p id="search-hint" class="hint">
+            Start typing a title or artist. Select a song to see emotional matches.
+          </p>
+        </section>
+
+        <section id="selected-section" class="selected-section hidden">
+          <p class="section-label">You picked</p>
+          <article id="selected-song" class="selected-card"></article>
+        </section>
+
+        <section id="results-section" class="results-section hidden">
+          <div class="results-header">
+            <h2>Same emotional wavelength</h2>
+            <p id="results-count" class="results-count"></p>
+          </div>
+          <div id="results-grid" class="results-grid"></div>
+        </section>
+
+        <section id="empty-state" class="empty-state">
+          <div class="empty-icon" aria-hidden="true">♪</div>
+          <p>Search for a song above to discover what else hits the same feeling.</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Phase 2 MVP · Manual vibe tags ·
+          <a href="https://github.com" id="repo-link">View on GitHub</a>
+        </p>
+      </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
